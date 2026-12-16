@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jaamun · Handcrafted Gulab Jamun &amp; Dry Fruit Laddu, Hyderabad</title>
+<meta name="description" content="Handcrafted Indian sweets, prepared fresh and delivered within 20 km of Miyapur, Hyderabad. Pre-order gulab jamun and dry fruit laddu online.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#190E25">
+<meta property="og:type" content="website"><meta property="og:title" content="Jaamun · An Art of Sweetness"><meta property="og:description" content="Handcrafted indulgence. Prepared fresh. Delivered to your doorstep."><meta property="og:image" content="images/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%AF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site">
+<header id="hdr"><button class="logo" data-go="top">Jaamun</button>
+<nav aria-label="Main"><a data-go="top">Home</a><a data-go="sweets">Our Sweets</a><a data-go="story">Our Story</a><a data-go="preorder">Pre-Order</a><a data-go="contact">Contact</a></nav>
+<div class="acts"><button class="ic" id="acct">Account</button><button class="ic" id="cartBtn" aria-label="Open cart">Cart <span id="cnt">0</span></button></div></header>
+<main>
+<section id="top" class="hero"><img class="bg" id="heroImg" alt="Gulab jamun glazed in golden syrup"><div class="shade"></div>
+<div class="hc"><h2>An Art of Sweetness.</h2><p>Handcrafted indulgence. Prepared fresh. Delivered to your doorstep.</p>
+<div class="row" style="justify-content:flex-start"><button class="btn pri" data-go="sweets">Discover the Collection</button><button class="btn" data-go="preorder">Order Your Sweets</button></div></div></section>
+<section id="story" class="story"><div class="pin"><img id="storyImg" alt=""><div class="shade"></div>
+<div class="steps"><div class="step on"><h3>Made in small batches</h3><p>Khoya is kneaded, rolled and fried low and slow until it turns deep amber.</p></div>
+<div class="step"><h3>Soaked, never rushed</h3><p>Each piece rests in warm cardamom syrup until it is soft right to the centre.</p></div>
+<div class="step"><h3>Fresh to your door</h3><p>Order by 6 PM and we prepare your sweets the next morning and deliver them that day.</p></div></div></div></section>
+<section id="sweets" class="sec"><h2>Our Sweets</h2><p style="opacity:.8;margin:0 0 28px">Choose a sweet, pick a pack and add it to your order.</p>
+<div class="shop"><div><div class="view" id="view"></div><div class="row2" id="angles" aria-label="Camera angle"></div></div>
+<div><div class="row2" role="tablist" id="tabs"></div><p id="pnote" style="line-height:1.6;margin:8px 0"></p>
+<div class="lbl">Pack size</div><div class="row2" role="radiogroup" id="sizes" aria-label="Pack size"></div>
+<div class="lbl">Quantity</div><div class="qty"><button id="qm" aria-label="Decrease quantity">−</button><span id="qv" aria-live="polite">1</span><button id="qp" aria-label="Increase quantity">+</button></div>
+<div class="price" id="pprice"></div><button class="btn pri" id="add" style="width:100%">Add to cart</button></div></div></section>
+<section id="preorder" class="sec"><h2>One-day pre-order</h2><p style="opacity:.8;margin:0">Every order is made fresh, so we ask for a day’s notice.</p><div class="steps3" id="pre"></div>
+<div class="row" style="justify-content:flex-start;margin-top:22px"><button class="btn pri" data-go="sweets">Start your order</button></div></section>
+</main>
+<footer id="contact"><div style="font-family:var(--serif);font-size:1.6rem;color:var(--champ)">Jaamun</div><div id="cinfo"></div><button id="replay">Replay welcome intro</button> <button id="adminLink" style="background:none;border:0;color:inherit;opacity:.5;text-decoration:underline;font-size:.8rem">Staff</button></footer>
+</div>
+<div id="adm" hidden></div>
+<div id="scrim"></div>
+<aside id="cart" aria-hidden="true" aria-label="Cart"><div class="chd"><h2>Your cart</h2><button class="x" id="cartClose">Close</button></div><div id="items"></div><div class="tot" id="tot"></div><button class="btn pri" id="goCo">Checkout</button></aside>
+<div id="co" role="dialog" aria-modal="true" aria-label="Checkout"></div>
+<div id="toast" role="status"></div>
+
+<section id="intro" aria-label="Welcome">
+  <div id="stage"><img id="ph" alt="Gulab jamun glazed in golden syrup on a black plate" src="images/gulab-jamun.jpg"><div id="veil"></div><div id="glint"></div><div id="pulse"></div><div id="drop"></div></div>
+  <canvas id="dust" aria-hidden="true"></canvas><div id="vig"></div><div id="brand" aria-hidden="true">Jaamun</div><div id="flash"></div>
+  <button id="sound" class="ctl" aria-pressed="false">Sound off</button>
+  <button id="skip" class="ctl">Skip intro</button>
+  <div class="copy">
+    <h1 id="h1" aria-label="Welcome to a world of sweetness">WELCOME TO A WORLD OF SWEETNESS</h1>
+    <p class="sub" id="sub">Where every bite tells a delicious story.</p>
+    <p class="fine" id="fine">Handcrafted with love. Prepared fresh for you.</p>
+    <button id="enter">ENTER THE SWEET EXPERIENCE</button>
+  </div>
+  <div id="syrup"></div>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
